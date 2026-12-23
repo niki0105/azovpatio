@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Азов Патио — эко-домики на берегу Азовского моря | Кучугуры</title>
+<meta name="description" content="Азов Патио — эко-домики из северного бруса в 120 метрах от Азовского моря в Кучугурах. Закрытая территория, мангальная зона, детская площадка.">
+<meta name="keywords" content="азов патио, отдых в кучугурах, кучугуры гостиница, домики у моря, азовское море кучугуры">
+<meta name="theme-color" content="#2C2118">
+<meta property="og:title" content="Азов Патио — идеальный отдых в Кучугурах">
+<meta property="og:description" content="Эко-домики из северного бруса в 120 м от Азовского моря">
+<meta property="og:image" content="images/hfhr.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://azovpatio.ru">
+<meta name="google-site-verification" content="_X8aIh-7h7z_xo6MCCcr1dLzWq3Fi2mnbKI0S-t4jqI">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --navy:#2C2118; --deep:#1F1812; --gold:#C4A574; --gold-2:#D4B98A;
+  --cream:#F5EFE4; --paper:#FAF6F0; --ink:#2A221A; --muted:#8A7B6B;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Montserrat',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.7,.18,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--paper);line-height:1.8;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1320px,90%);margin:0 auto}
+
+/* ---------- типографика ---------- */
+.label{font-size:.72rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);font-weight:500;display:block;margin-bottom:22px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08}
+h2.big{font-size:clamp(2.4rem,5.2vw,4.8rem);letter-spacing:.01em}
+h2.big em{font-style:italic;color:var(--gold)}
+.lead{font-family:var(--serif);font-size:clamp(1.3rem,2.2vw,1.9rem);line-height:1.5;font-weight:400}
+.txt{color:var(--muted);font-size:.95rem;max-width:560px}
+.dark .txt{color:rgba(255,255,255,.7)}
+.dark{background:var(--navy);color:#fff}
+
+/* ---------- кнопки ---------- */
+.btn{display:inline-flex;align-items:center;gap:16px;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;font-weight:500;padding:18px 34px;border:1px solid var(--gold);color:var(--gold);transition:.45s var(--ease);position:relative;overflow:hidden;z-index:1}
+.btn::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateY(101%);transition:.45s var(--ease);z-index:-1}
+.btn:hover{color:var(--deep)}.btn:hover::before{transform:none}
+.btn.solid{background:var(--gold);color:var(--deep)}
+.btn.solid::before{background:#fff}
+.btn.white{border-color:#fff;color:#fff}.btn.white::before{background:#fff}.btn.white:hover{color:var(--deep)}
+.link{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;font-weight:500;color:var(--gold);display:inline-flex;gap:14px;align-items:center;border-bottom:1px solid transparent;padding-bottom:4px;transition:.3s}
+.link:hover{border-color:var(--gold)}
+.link::after{content:"→";transition:.3s}.link:hover::after{transform:translateX(6px)}
+
+/* ---------- прелоадер ---------- */
+#pre{position:fixed;inset:0;background:var(--deep);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .9s .2s,visibility .9s .2s}
+#pre.hide{opacity:0;visibility:hidden}
+#pre .pl{font-family:var(--serif);font-size:2.4rem;letter-spacing:.35em;color:#fff;animation:fadeUp 1.2s var(--ease) both}
+#pre .ps{font-size:.65rem;letter-spacing:.5em;color:var(--gold);text-transform:uppercase;animation:fadeUp 1.2s .3s var(--ease) both}
+#pre i{width:80px;height:1px;background:rgba(255,255,255,.2);position:relative;overflow:hidden}
+#pre i::after{content:"";position:absolute;inset:0;background:var(--gold);animation:load 1.3s var(--ease) forwards;transform:translateX(-100%)}
+@keyframes load{to{transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+/* ---------- шапка ---------- */
+header{position:fixed;top:0;left:0;right:0;z-index:100;transition:.5s var(--ease);padding:26px 0;color:#fff}
+header.solid{background:rgba(31,24,18,.92);backdrop-filter:blur(14px);padding:14px 0}
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+.bar-l{display:flex;align-items:center;gap:36px}
+.menu-btn{display:flex;align-items:center;gap:14px;font-size:.68rem;letter-spacing:.35em;text-transform:uppercase;font-weight:500}
+.burger{width:30px;height:12px;position:relative}
+.burger::before,.burger::after{content:"";position:absolute;left:0;height:1px;background:#fff;transition:.4s var(--ease)}
+.burger::before{top:0;width:30px}.burger::after{bottom:0;width:20px}
+.menu-btn:hover .burger::after{width:30px}
+.phone{font-size:.78rem;letter-spacing:.15em;opacity:.85}
+.phone:hover{color:var(--gold)}
+.logo{text-align:center;line-height:1}
+.logo b{font-family:var(--serif);font-size:1.9rem;letter-spacing:.38em;font-weight:500;display:block;padding-left:.38em}
+.logo small{font-size:.5rem;letter-spacing:.6em;text-transform:uppercase;color:var(--gold);display:block;margin-top:8px;padding-left:.6em}
+.bar-r{display:flex;justify-content:flex-end;align-items:center;gap:24px}
+.bar-r .btn{padding:13px 26px;color:#fff;border-color:rgba(255,255,255,.7)}
+
+/* ---------- полноэкранное меню ---------- */
+#nav{position:fixed;inset:0;z-index:150;background:var(--deep);color:#fff;display:grid;grid-template-columns:1fr 1fr;visibility:hidden;clip-path:inset(0 0 100% 0);transition:clip-path .9s var(--ease),visibility .9s}
+#nav.open{visibility:visible;clip-path:inset(0)}
+.nav-l{padding:14vh 8% 6vh;display:flex;flex-direction:column;justify-content:center}
+.nav-l a.m{font-family:var(--serif);font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.3;display:block;opacity:0;transform:translateY(30px);transition:.7s var(--ease),color .3s}
+#nav.open .nav-l a.m{opacity:1;transform:none}
+#nav.open .nav-l a.m:nth-child(1){transition-delay:.35s}#nav.open .nav-l a.m:nth-child(2){transition-delay:.42s}#nav.open .nav-l a.m:nth-child(3){transition-delay:.49s}#nav.open .nav-l a.m:nth-child(4){transition-delay:.56s}#nav.open .nav-l a.m:nth-child(5){transition-delay:.63s}#nav.open .nav-l a.m:nth-child(6){transition-delay:.7s}#nav.open .nav-l a.m:nth-child(7){transition-delay:.77s}
+.nav-l a.m:hover{color:var(--gold);padding-left:18px}
+.nav-l a.m span{font-family:var(--sans);font-size:.65rem;letter-spacing:.3em;color:var(--gold);vertical-align:super;margin-right:18px}
+.nav-r{position:relative;background:url('images/photo-2026-03-30-19-39-29.jpg') center/cover}
+.nav-r::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,24,18,.55),rgba(31,24,18,.9))}
+.nav-r div{position:absolute;inset:0;padding:14vh 12% 6vh;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;z-index:1}
+.nav-r h4{font-size:.68rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-top:20px}
+.nav-r a{font-size:.95rem}.nav-r a:hover{color:var(--gold)}
+.nav-x{position:absolute;top:30px;right:5%;z-index:5;font-size:.68rem;letter-spacing:.35em;text-transform:uppercase;display:flex;gap:14px;align-items:center}
+.nav-x::after{content:"✕";font-size:1rem;letter-spacing:0}
+
+/* ---------- герой ---------- */
+.hero{position:relative;height:100vh;min-height:680px;color:#fff;overflow:hidden;background:var(--deep)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 2s ease}
+.slide.on{opacity:1}
+.slide div{position:absolute;inset:0;background-size:cover;background-position:center;transform:scale(1.12)}
+.slide.on div{animation:kb 9s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,24,18,.55) 0%,rgba(31,24,18,.15) 40%,rgba(31,24,18,.75) 100%)}
+.hero-c{position:absolute;z-index:2;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 5%}
+.hero-c .label{color:#fff;opacity:.9}
+.hero h1{font-size:clamp(3rem,9vw,8.5rem);letter-spacing:.06em;font-weight:500;line-height:1}
+.hero h1 em{display:block;font-size:.34em;letter-spacing:.38em;font-style:italic;color:var(--gold-2);margin-top:22px;font-weight:400}
+.hero-sub{margin-top:30px;font-size:.78rem;letter-spacing:.35em;text-transform:uppercase;opacity:.85}
+.hero-dots{position:absolute;z-index:3;bottom:150px;left:50%;transform:translateX(-50%);display:flex;gap:10px}
+.hero-dots i{width:34px;height:2px;background:rgba(255,255,255,.35);cursor:pointer;position:relative;overflow:hidden}
+.hero-dots i.on::after{content:"";position:absolute;inset:0;background:var(--gold);animation:fill 6s linear forwards;transform-origin:left}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.scroll{position:absolute;z-index:3;left:5%;bottom:150px;font-size:.6rem;letter-spacing:.4em;text-transform:uppercase;writing-mode:vertical-rl;display:flex;align-items:center;gap:14px;opacity:.8}
+.scroll::after{content:"";width:1px;height:60px;background:linear-gradient(var(--gold),transparent);animation:sc 2s infinite}
+@keyframes sc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.discover{position:absolute;z-index:3;right:5%;bottom:150px;max-width:290px;background:rgba(31,24,18,.55);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);padding:22px 26px;font-size:.82rem}
+.discover b{display:block;font-family:var(--serif);font-size:1.4rem;font-weight:500;margin:4px 0 6px}
+
+/* ---------- строка бронирования ---------- */
+.book{position:absolute;z-index:6;left:50%;transform:translateX(-50%);bottom:40px;width:min(1180px,92%);background:rgba(250,246,240,.97);backdrop-filter:blur(10px);display:grid;grid-template-columns:repeat(5,1fr) auto;box-shadow:0 30px 70px rgba(0,0,0,.35);color:var(--ink)}
+.book label{padding:18px 24px;border-right:1px solid rgba(42,34,26,.12);display:block;cursor:pointer}
+.book label span{display:block;font-size:.58rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:4px}
+.book input,.book select{width:100%;border:none;background:none;font-family:var(--sans);font-size:.92rem;color:var(--ink);outline:none;font-weight:400;appearance:none}
+.book .go{background:var(--navy);color:#fff;padding:0 42px;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;font-weight:500;transition:.4s}
+.book .go:hover{background:var(--gold);color:var(--deep)}
+
+/* ---------- вступление ---------- */
+section{position:relative}
+.intro{padding:170px 0 120px;text-align:center;background:var(--paper)}
+.intro .lead{max-width:880px;margin:0 auto 30px}
+.intro .txt{margin:0 auto 40px}
+.ornament{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:40px;color:var(--gold)}
+.ornament::before,.ornament::after{content:"";width:60px;height:1px;background:var(--gold)}
+.intro-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:100px;padding-top:60px;border-top:1px solid rgba(42,34,26,.12)}
+.intro-stats b{font-family:var(--serif);font-size:clamp(2.6rem,5vw,4.4rem);font-weight:500;color:var(--navy);display:block;line-height:1}
+.intro-stats span{font-size:.65rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);display:block;margin-top:10px}
+
+/* ---------- полноэкранный баннер ---------- */
+.banner{height:100vh;min-height:620px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
+.banner .bg{position:absolute;inset:-12% 0;background-size:cover;background-position:center;will-change:transform}
+.banner::after{content:"";position:absolute;inset:0;background:rgba(31,24,18,.45)}
+.banner .in{position:relative;z-index:2;padding:0 5%}
+.banner .in .label{color:#fff}
+.banner h2{max-width:900px;margin:0 auto 40px}
+
+/* ---------- домики ---------- */
+.rooms{padding:150px 0 100px;background:var(--cream)}
+.rooms-head{text-align:center;margin-bottom:110px}
+.row{display:grid;grid-template-columns:1.25fr 1fr;gap:100px;align-items:center;margin-bottom:150px}
+.row.flip{grid-template-columns:1fr 1.25fr}
+.row.flip .ph{order:2}
+.ph{position:relative}
+.slider{position:relative;overflow:hidden;aspect-ratio:4/3.1;background:var(--navy);cursor:zoom-in}
+.track{display:flex;height:100%;transition:transform 1s var(--ease)}
+.track img{min-width:100%;height:100%;object-fit:cover}
+.arr{position:absolute;bottom:0;display:flex;z-index:3}
+.arr button{width:64px;height:64px;background:var(--paper);font-size:1.1rem;transition:.3s;color:var(--navy)}
+.arr button:hover{background:var(--gold);color:#fff}
+.ph .arr{right:0;bottom:0}
+.row.flip .ph .arr{left:0;right:auto}
+.cnt{position:absolute;top:22px;left:22px;z-index:3;background:rgba(31,24,18,.6);backdrop-filter:blur(6px);color:#fff;font-size:.65rem;letter-spacing:.25em;padding:8px 14px}
+.tagnew{position:absolute;top:22px;right:22px;z-index:3;background:var(--gold);color:var(--deep);font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600;padding:9px 16px}
+.vid{position:absolute;left:0;bottom:0;z-index:3;display:flex;align-items:center;gap:14px;background:var(--navy);color:#fff;height:64px;padding:0 26px;font-size:.64rem;letter-spacing:.3em;text-transform:uppercase;transition:.3s}
+.row.flip .vid{left:auto;right:0}
+.vid:hover{background:var(--gold);color:var(--deep)}
+.vid i{width:30px;height:30px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.6rem;padding-left:2px}
+.row .num{font-family:var(--serif);font-size:1.2rem;color:var(--gold);font-style:italic;margin-bottom:12px;display:block}
+.row h3{font-size:clamp(2.2rem,3.8vw,3.6rem);margin-bottom:14px;color:var(--navy)}
+.row .area{font-size:.68rem;letter-spacing:.35em;text-transform:uppercase;color:var(--muted);margin-bottom:26px;display:block}
+.row .desc{font-family:var(--serif);font-size:1.4rem;line-height:1.5;margin-bottom:30px;color:var(--ink)}
+.specs{list-style:none;margin-bottom:34px;border-top:1px solid rgba(42,34,26,.14)}
+.specs li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid rgba(42,34,26,.14);font-size:.86rem}
+.specs li span{color:var(--muted);text-transform:uppercase;letter-spacing:.2em;font-size:.65rem;padding-top:3px}
+.specs li b{font-weight:400;text-align:right}
+.pr{display:flex;align-items:baseline;gap:12px;margin-bottom:34px}
+.pr b{font-family:var(--serif);font-size:2.2rem;font-weight:500;color:var(--navy)}
+.pr span{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.btns{display:flex;gap:18px;flex-wrap:wrap}
+
+/* ---------- эко ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:90vh}
+.split .img{position:relative;overflow:hidden}
+.split .img .bg{position:absolute;inset:-10% 0;background-size:cover;background-position:center;will-change:transform}
+.split .cnt2{padding:140px 9%;display:flex;flex-direction:column;justify-content:center}
+.split h2{margin-bottom:34px}
+.ticks{list-style:none;margin:30px 0 44px}
+.ticks li{padding:12px 0 12px 34px;position:relative;font-size:.92rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.ticks li::before{content:"";position:absolute;left:0;top:50%;width:18px;height:1px;background:var(--gold)}
+
+/* ---------- слайдер впечатлений ---------- */
+.exp{padding:150px 0 140px;background:var(--paper)}
+.exp.dark{background:var(--deep)}
+.exp-top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:70px;flex-wrap:wrap}
+.ctrl{display:flex;gap:10px}
+.ctrl button{width:60px;height:60px;border:1px solid rgba(200,161,90,.6);color:var(--gold);transition:.3s;font-size:1.1rem}
+.ctrl button:hover{background:var(--gold);color:var(--deep)}
+.rail{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 5% 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+.card{flex:0 0 clamp(280px,28vw,420px);scroll-snap-align:start}
+.card .im{aspect-ratio:3/4;overflow:hidden;background:var(--navy);margin-bottom:24px}
+.card img{width:100%;height:100%;object-fit:cover;transition:1.2s var(--ease);pointer-events:none;user-select:none}
+.card:hover img{transform:scale(1.08)}
+.card small{font-size:.62rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:8px}
+.card h4{font-family:var(--serif);font-size:1.7rem;font-weight:500;margin-bottom:8px;line-height:1.15}
+.card p{font-size:.85rem;opacity:.7}
+
+
+/* ---------- территория: бенто-карточки ---------- */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(300px,auto);gap:16px}
+.tc{position:relative;overflow:hidden;background:#fff;border:1px solid rgba(42,34,26,.1);padding:34px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .6s var(--ease),background .5s,color .5s,box-shadow .6s,border-color .5s;isolation:isolate}
+.tc::before{content:"";position:absolute;inset:0;background:var(--navy);transform:translateY(101%);transition:transform .6s var(--ease);z-index:-1}
+.tc:hover{transform:translateY(-6px);color:#fff;box-shadow:0 30px 60px rgba(44,33,24,.22);border-color:var(--navy)}
+.tc:hover::before{transform:none}
+.tc-n{font-family:var(--serif);font-size:1.3rem;font-style:italic;color:var(--gold);line-height:1;transition:.5s}
+.tc-i{position:absolute;right:26px;top:26px;width:62px;height:62px;color:var(--gold);transition:transform .8s var(--ease)}
+.tc:hover .tc-i{transform:rotate(-8deg) scale(1.18)}
+.tc-b small{font-size:.62rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:10px}
+.tc-b h4{font-family:var(--serif);font-size:1.75rem;font-weight:500;line-height:1.15;margin-bottom:10px}
+.tc-b p{font-size:.85rem;color:var(--muted);transition:color .5s}
+.tc:hover .tc-b p{color:rgba(255,255,255,.75)}
+.tc.a{grid-column:span 2;grid-row:span 2;background:var(--navy);color:#fff;border-color:var(--navy)}
+.tc.a::before{background:var(--gold)}
+.tc.a:hover{color:var(--deep)}.tc.a:hover .tc-b p{color:rgba(31,24,18,.8)}.tc.a:hover .tc-n,.tc.a:hover .tc-b small,.tc.a:hover .tc-i{color:var(--deep)}
+.tc.a .tc-n{font-size:clamp(7rem,15vw,13rem);font-style:normal;font-weight:400;letter-spacing:-.03em;color:#fff}
+.tc.a .tc-n small{font-size:.22em;letter-spacing:.2em;margin-left:10px;color:var(--gold);display:inline;margin-bottom:0}
+.tc.a:hover .tc-n{color:var(--deep)}
+.tc.a .tc-i{width:96px;height:96px}
+.tc.a .tc-b h4{font-size:2.4rem}.tc.a .tc-b p{color:rgba(255,255,255,.7);max-width:380px}
+.tc.b{grid-column:span 2;background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.tc.b .tc-b p,.tc.b .tc-n,.tc.b .tc-b small,.tc.b .tc-i{color:var(--deep)}
+.tc.b::before{background:var(--deep)}
+.tc.b:hover .tc-b p{color:rgba(255,255,255,.75)}.tc.b:hover .tc-n,.tc.b:hover .tc-b small,.tc.b:hover .tc-i{color:var(--gold)}
+@media(max-width:1000px){.bento{grid-template-columns:1fr 1fr;grid-auto-rows:minmax(260px,auto)}.tc.a{grid-column:span 2;grid-row:span 1}.tc.b{grid-column:span 2}.tc{padding:26px}}
+@media(max-width:560px){.bento{grid-template-columns:1fr}.tc.a,.tc.b{grid-column:auto}.tc-i{width:50px;height:50px}}
+
+/* ---------- море ---------- */
+.sea{height:110vh;min-height:700px}
+.sea .big-n{font-family:var(--serif);font-size:clamp(7rem,24vw,22rem);line-height:.9;font-weight:400;letter-spacing:-.02em;color:#fff;text-shadow:0 10px 60px rgba(0,0,0,.3)}
+.sea .big-n small{font-size:.22em;letter-spacing:.2em;margin-left:10px}
+.sea p{font-size:.78rem;letter-spacing:.4em;text-transform:uppercase;margin:10px 0 36px}
+
+/* ---------- галерея ---------- */
+.gal{padding:150px 0;background:var(--cream)}
+.gal-head{text-align:center;margin-bottom:80px}
+.grid{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px}
+.grid div{overflow:hidden;position:relative;cursor:zoom-in;background:var(--navy)}
+.grid div:nth-child(7n+1){grid-row:span 2}
+.grid div:nth-child(7n+4){grid-column:span 2}
+.grid img{width:100%;height:100%;object-fit:cover;object-position:center 55%;transition:1.2s var(--ease)}
+.grid div:hover img{transform:scale(1.1)}
+.grid div::after{content:"+";position:absolute;inset:0;display:grid;place-items:center;font-size:2.6rem;color:#fff;background:rgba(31,24,18,.4);opacity:0;transition:.4s;font-family:var(--serif)}
+.grid div:hover::after{opacity:1}
+.gal-more{text-align:center;margin-top:60px}
+
+/* ---------- отзывы ---------- */
+.rev{padding:160px 0;text-align:center;background:var(--navy);color:#fff;overflow:hidden}
+.rev-box{position:relative;max-width:920px;margin:50px auto 0;min-height:340px}
+.q{position:absolute;inset:0;opacity:0;transform:translateY(24px);transition:.9s var(--ease);pointer-events:none}
+.q.on{opacity:1;transform:none;pointer-events:auto;position:relative}
+.q p{font-family:var(--serif);font-size:clamp(1.15rem,2vw,1.7rem);line-height:1.55;font-style:italic;font-weight:400}
+.q b{display:block;margin-top:34px;font-size:.72rem;letter-spacing:.35em;text-transform:uppercase;font-weight:500;color:var(--gold)}
+.q span{font-size:.75rem;opacity:.55;letter-spacing:.1em}
+.stars{color:var(--gold);letter-spacing:8px;margin-bottom:34px}
+.dots{display:flex;gap:12px;justify-content:center;margin-top:50px}
+.dots i{width:40px;height:2px;background:rgba(255,255,255,.25);cursor:pointer;transition:.4s}
+.dots i.on{background:var(--gold)}
+
+/* ---------- FAQ ---------- */
+.faq{padding:150px 0;background:var(--paper)}
+.faq-g{display:grid;grid-template-columns:1fr 1.4fr;gap:100px}
+.f{border-bottom:1px solid rgba(42,34,26,.14)}
+.f:first-child{border-top:1px solid rgba(42,34,26,.14)}
+.f button{width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;padding:28px 0;font-family:var(--serif);font-size:1.5rem;font-weight:500;color:var(--navy)}
+.f button::after{content:"+";font-size:2rem;color:var(--gold);transition:.4s;font-family:var(--sans);font-weight:200}
+.f.on button::after{transform:rotate(45deg)}
+.f div{max-height:0;overflow:hidden;transition:max-height .6s var(--ease);color:var(--muted);font-size:.93rem}
+.f.on div{max-height:260px}
+.f div p{padding-bottom:28px}
+
+/* ---------- форма заявки ---------- */
+.req{padding:150px 0;background:var(--cream)}
+.req-g{display:grid;grid-template-columns:1fr 1.2fr;gap:100px;align-items:start}
+.form{background:#fff;padding:60px;box-shadow:0 40px 90px rgba(44,33,24,.12)}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.fld{margin-bottom:30px;position:relative}
+.fld label{font-size:.6rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:500;display:block;margin-bottom:6px}
+.fld input,.fld select{width:100%;border:none;border-bottom:1px solid rgba(42,34,26,.25);padding:10px 0;font-family:var(--sans);font-size:.95rem;font-weight:400;background:none;outline:none;transition:.3s;color:var(--ink);border-radius:0}
+.fld input:focus,.fld select:focus{border-color:var(--gold)}
+.chk{display:flex;gap:12px;align-items:center;font-size:.88rem;margin-bottom:26px;cursor:pointer}
+.chk input{accent-color:var(--gold);width:16px;height:16px}
+#petF{display:none}
+.form .btn{width:100%;justify-content:center}
+.note{font-size:.72rem;color:var(--muted);margin-top:16px;text-align:center}
+.cont-list{margin-top:50px;list-style:none}
+.cont-list li{padding:20px 0;border-bottom:1px solid rgba(42,34,26,.14);display:flex;gap:26px;font-size:.95rem}
+.cont-list li span{width:100px;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);padding-top:4px;flex-shrink:0}
+.soc{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.soc a{border:1px solid rgba(42,34,26,.25);padding:12px 22px;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;font-weight:500;transition:.3s}
+.soc a:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* ---------- футер ---------- */
+footer{background:var(--deep);color:#fff;padding:130px 0 40px}
+.find{display:grid;grid-template-columns:1fr 1.3fr;gap:100px;margin-bottom:100px}
+.find h2{margin-bottom:40px}
+.find ul{list-style:none}
+.find li{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.92rem;display:flex;gap:26px}
+.find li span{width:90px;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);padding-top:4px;flex-shrink:0}
+.find li a:hover{color:var(--gold)}
+.mapb{min-height:440px;filter:grayscale(.85) contrast(1.05) brightness(.85);transition:.6s}
+.mapb:hover{filter:none}
+.mapb iframe{width:100%;height:100%;min-height:440px;border:0}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding-top:34px;font-size:.72rem;letter-spacing:.12em;opacity:.65}
+.fl{text-align:center;margin-bottom:80px}
+.fl b{font-family:var(--serif);font-size:clamp(2rem,6vw,5rem);letter-spacing:.35em;font-weight:500;display:block;padding-left:.35em}
+.fl small{font-size:.6rem;letter-spacing:.6em;color:var(--gold);text-transform:uppercase}
+
+/* ---------- плавающая кнопка ---------- */
+.fab{position:fixed;right:26px;bottom:26px;z-index:90;width:62px;height:62px;border-radius:50%;background:var(--gold);color:var(--deep);display:grid;place-items:center;font-size:1.5rem;box-shadow:0 12px 34px rgba(0,0,0,.3);transition:.4s;transform:scale(0)}
+.fab.show{transform:scale(1)}
+.fab:hover{background:#fff}
+
+/* ---------- модалки ---------- */
+.modal{position:fixed;inset:0;z-index:300;background:rgba(31,24,18,.96);display:none;align-items:center;justify-content:center;padding:30px}
+.modal.open{display:flex;animation:fadeUp .5s var(--ease)}
+.modal img,.modal video{max-width:92vw;max-height:84vh;object-fit:contain}
+.mx{position:absolute;top:26px;right:34px;font-size:.66rem;letter-spacing:.35em;text-transform:uppercase;color:#fff;display:flex;gap:12px;align-items:center}
+.mx::after{content:"✕";font-size:1.1rem;letter-spacing:0}
+.mn{position:absolute;top:50%;transform:translateY(-50%);width:60px;height:60px;border:1px solid rgba(255,255,255,.4);color:#fff;font-size:1.2rem;transition:.3s}
+.mn:hover{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.mp{left:30px}.mnx{right:30px}
+.mc{position:absolute;bottom:28px;left:0;right:0;text-align:center;color:#fff;font-size:.66rem;letter-spacing:.3em}
+.novid{max-width:480px;text-align:center;color:#fff}
+.novid h3{font-size:2.2rem;margin-bottom:16px}
+.novid p{opacity:.7;font-size:.92rem;margin-bottom:30px}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(50px);transition:1.2s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.15s}.rv.d2{transition-delay:.3s}.rv.d3{transition-delay:.45s}
+.mask{clip-path:inset(0 0 100% 0);transition:clip-path 1.5s var(--ease)}
+.mask.in{clip-path:inset(0)}
+
+/* ---------- адаптив ---------- */
+@media(max-width:1000px){
+  .bar-l .phone{display:none}
+  .bar-r .btn{display:none}
+  #nav{grid-template-columns:1fr}.nav-r{display:none}
+  .book{grid-template-columns:1fr 1fr;bottom:20px}
+  .book label{padding:12px 16px}.book .go{grid-column:1/-1;padding:18px}
+  .book label:nth-child(5){display:none}
+  .discover,.scroll{display:none}
+  .hero-dots{bottom:230px}
+  .row,.row.flip{grid-template-columns:1fr;gap:50px;margin-bottom:100px}
+  .row.flip .ph{order:0}
+  .split{grid-template-columns:1fr}.split .img{height:60vh}.split .cnt2{padding:90px 7%}
+  .intro-stats{grid-template-columns:1fr 1fr}
+  .faq-g,.req-g,.find{grid-template-columns:1fr;gap:50px}
+  .form{padding:34px 24px}.fr{grid-template-columns:1fr;gap:0}
+  .grid{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+  .grid div:nth-child(7n+4){grid-column:span 1}
+  .logo b{font-size:1.4rem}
+  .mn{width:46px;height:46px}.mp{left:8px}.mnx{right:8px}
+}
+</style>
+</head>
+<body>
+
+<!-- Прелоадер -->
+<div id="pre"><div class="pl">АЗОВ ПАТИО</div><div class="ps">Кучугуры · Азовское море</div><i></i></div>
+
+<!-- Шапка -->
+<header id="hdr">
+  <div class="wrap bar">
+    <div class="bar-l">
+      <button class="menu-btn" id="openNav"><span class="burger"></span><span>Меню</span></button>
+      <a class="phone" href="tel:+79183623277">+7 918 362 32 77</a>
+    </div>
+    <a class="logo" href="#top"><b>АЗОВ ПАТИО</b><small>Кучугуры · у моря</small></a>
+    <div class="bar-r"><a class="btn" href="#request">Забронировать</a></div>
+  </div>
+</header>
+
+<!-- Меню -->
+<div id="nav">
+  <button class="nav-x" id="closeNav">Закрыть</button>
+  <div class="nav-l">
+    <a class="m" href="#about"><span>01</span>Об отеле</a>
+    <a class="m" href="#rooms"><span>02</span>Домики</a>
+    <a class="m" href="#territory"><span>03</span>Территория</a>
+    <a class="m" href="#gallery"><span>04</span>Галерея</a>
+    <a class="m" href="#reviews"><span>05</span>Отзывы</a>
+    <a class="m" href="#faq"><span>06</span>Вопросы</a>
+    <a class="m" href="#contacts"><span>07</span>Контакты</a>
+  </div>
+  <div class="nav-r"><div>
+    <h4>Домики</h4>
+    <a href="#room-standard">Патио Стандарт</a><a href="#room-veranda">Патио с большой верандой</a><a href="#room-family">Семейный Патио</a><a href="#room-lux">Патио-Люкс</a>
+    <h4>Связь</h4>
+    <a href="tel:+79183623277">+7 918 362 32 77</a><a href="mailto:azovpatio@mail.ru">azovpatio@mail.ru</a>
+    <a href="#" style="opacity:.7;font-size:.85rem">пос. Кучугуры, ул. Молодёжная 56</a>
+  </div></div>
+</div>
+
+<!-- ГЕРОЙ -->
+<section class="hero" id="top">
+  <!-- КАРТИНКИ ГЕРОЯ: меняются в массиве HERO_SLIDES в конце файла -->
+  <div id="slides"></div>
+  <div class="hero-c">
+    <span class="label">Эко-домики на берегу Азовского моря</span>
+    <h1>АЗОВ ПАТИО<em>Ваш тихий дворик у моря</em></h1>
+    <div class="hero-sub">120 метров до берега</div>
+  </div>
+  <div class="scroll">Листайте</div>
+  <div class="discover"><small style="font-size:.6rem;letter-spacing:.35em;color:var(--gold);text-transform:uppercase">Откройте для себя</small><b>Домики из северного бруса</b>Закрытая территория и море в трёх минутах.</div>
+  <div class="hero-dots" id="dots"></div>
+
+  <form class="book" id="quick">
+    <label><span>Заезд</span><input type="date" id="q_in" required></label>
+    <label><span>Выезд</span><input type="date" id="q_out" required></label>
+    <label><span>Взрослые</span><select id="q_ad"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+    <label><span>Дети</span><select id="q_ch"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+    <label><span>Домик</span><select id="q_room"></select></label>
+    <button class="go" type="submit">Проверить наличие</button>
+  </form>
+</section>
+
+<!-- ВСТУПЛЕНИЕ -->
+<section class="intro" id="about">
+  <div class="wrap">
+    <div class="ornament rv">✦</div>
+    <span class="label rv">Добро пожаловать в уют</span>
+    <p class="lead rv d1">«Азов Патио» — гостиничный дворик, где каждый домик имеет собственную веранду для отдыха. Здесь нет соседей сверху — только небо, морской бриз и звуки природы.</p>
+    <p class="txt rv d2">Мы создали пространство для тех, кто ценит тишину, комфорт и близость к морю. Закрытая территория, домики из северного бруса с мебелью из массива дуба, кондиционер, телевизор и Wi-Fi в каждом — и добрые хозяева, к которым гости возвращаются годами.</p>
+    <a class="link rv d3" href="#rooms">Выбрать домик</a>
+    <div class="intro-stats">
+      <div class="rv"><b data-n="120">0</b><span>метров до моря</span></div>
+      <div class="rv d1"><b data-n="4">0</b><span>типа домиков</span></div>
+      <div class="rv d2"><b data-n="9" data-s="+">0</b><span>лет — постоянные гости</span></div>
+      <div class="rv d3"><b data-n="100" data-s="%">0</b><span>уюта и тишины</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- БАННЕР: WELCOME TO STYLE -->
+<section class="banner">
+  <div class="bg" data-par="0.25" style="background-image:url('images/IMG-20230627-204645-737.jpg')"></div>
+  <div class="in">
+    <span class="label rv">Добро пожаловать в стиль</span>
+    <h2 class="big rv d1">Дерево, зелень и <em>закрытая территория</em><br>у самого моря</h2>
+    <a class="btn white rv d2" href="#rooms">Смотреть домики</a>
+  </div>
+</section>
+
+<!-- ДОМИКИ -->
+<section class="rooms" id="rooms">
+  <div class="wrap">
+    <div class="rooms-head">
+      <span class="label rv">Размещение</span>
+      <h2 class="big rv d1">Четыре <em>типа домиков</em><br>для вашего отдыха</h2>
+    </div>
+    <div id="roomsList"></div>
+  </div>
+</section>
+
+<!-- ЭКО -->
+<section class="split dark" id="eco">
+  <div class="img"><div class="bg" data-par="0.18" style="background-image:url('images/photo-2026-03-30-19-39-03.jpg')"></div></div>
+  <div class="cnt2">
+    <span class="label rv">Эко-пространство</span>
+    <h2 class="big rv d1">Экологичное<br>пространство <em>для жизни</em></h2>
+    <p class="txt rv d2">Гости размещаются в просторных и экологически чистых домиках из северного бруса. Мебель — из массива дуба. Каждый дом оборудован всем необходимым: от посуды до кондиционера с телевизором.</p>
+    <ul class="ticks rv d2">
+      <li>Домики из северного бруса</li>
+      <li>Мебель из массива дуба</li>
+      <li>Кондиционер, телевизор и бесплатный Wi-Fi</li>
+      <li>Кухонная зона с техникой и посудой</li>
+      <li>Благоустроенная зелёная территория</li>
+    </ul>
+    <div class="rv d3"><a class="link" href="#request">Забронировать</a></div>
+  </div>
+</section>
+
+<!-- ТЕРРИТОРИЯ (слайдер как "Taste" у Elivi) -->
+<section class="exp" id="territory">
+  <div class="wrap">
+    <div class="exp-top" style="margin-bottom:60px">
+      <div>
+        <span class="label rv">Добро пожаловать к отдыху</span>
+        <h2 class="big rv d1">Всё, что нужно<br>для <em>спокойного лета</em></h2>
+      </div>
+    </div>
+    <div class="bento">
+      <article class="tc a rv"><div class="tc-n">120<small>м</small></div><svg class="tc-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c3 0 3-3 6-3s3 3 6 3 3-3 6-3"/><path d="M3 20c3 0 3-3 6-3s3 3 6 3 3-3 6-3"/><circle cx="17" cy="6" r="2.5"/></svg><div class="tc-b"><small>Пляж</small><h4>До моря</h4><p>Тёплое мелководье и золотой песок — три минуты пешком, даже с малышом.</p></div></article>
+      <article class="tc  rv"><div class="tc-n">01<small></small></div><svg class="tc-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/><path d="M2 20h20"/></svg><div class="tc-b"><small>Детям</small><h4>Детская площадка</h4><p>Батут, детский домик и качели. Пока дети играют, взрослые отдыхают рядом.</p></div></article>
+      <article class="tc  rv"><div class="tc-n">02<small></small></div><svg class="tc-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 9c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 13c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg><div class="tc-b"><small>Двор</small><h4>Своё патио</h4><p>Каждый домик выходит на собственный дворик в тени зелени.</p></div></article>
+      <article class="tc  rv"><div class="tc-n">03<small></small></div><svg class="tc-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v8a2 2 0 0 0 2 2v8"/><path d="M10 3v8"/><path d="M6 7h4"/><path d="M17 3c-2 2-2 6 0 8v10"/></svg><div class="tc-b"><small>Дом</small><h4>Кухонная зона</h4><p>Техника и посуда — готовьте как дома. Общая оборудованная кухня тоже есть.</p></div></article>
+      <article class="tc rv"><div class="tc-n">04<small></small></div><svg class="tc-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1"/></svg><div class="tc-b"><small>Безопасность</small><h4>Закрытая территория</h4><p>Парковка, тишина и спокойствие для всей семьи.</p></div></article>
+      <article class="tc  rv"><div class="tc-n">06<small></small></div><svg class="tc-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg><div class="tc-b"><small>Вечер</small><h4>Мангальная зона</h4><p>Со всем необходимым реквизитом для шашлыка.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- МОРЕ -->
+<section class="banner sea">
+  <div class="bg" data-par="0.3" style="background-image:url('images/photo-2026-03-30-19-39-14.jpg')"></div>
+  <div class="in">
+    <span class="label rv">Добро пожаловать к морю</span>
+    <div class="big-n rv d1">120<small>М</small></div>
+    <p class="rv d2">отделяют ваши двери от Азовского моря</p>
+    <a class="btn white rv d3" href="#gallery">Смотреть фотографии</a>
+  </div>
+</section>
+
+<!-- РЯДОМ -->
+<section class="exp dark" id="near">
+  <div class="wrap exp-top">
+    <div>
+      <span class="label rv">Рядом с нами</span>
+      <h2 class="big rv d1">Что посмотреть <em>в округе</em></h2>
+      <p class="txt rv d2" style="margin-top:20px">Интересные места.</p>
+    </div>
+    <div class="ctrl rv"><button data-rail="r2" data-dir="-1">←</button><button data-rail="r2" data-dir="1">→</button></div>
+  </div>
+  <div class="rail" id="r2"></div>
+</section>
+
+<!-- ГАЛЕРЕЯ -->
+<section class="gal" id="gallery">
+  <div class="wrap">
+    <div class="gal-head">
+      <span class="label rv">Галерея</span>
+      <h2 class="big rv d1">Азов Патио <em>в фотографиях</em></h2>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="gal-more"><button class="btn" id="moreG">Показать все фото</button></div>
+  </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section class="rev" id="reviews">
+  <div class="wrap">
+    <span class="label rv">Отзывы гостей</span>
+    <h2 class="big rv d1">Возвращаются <em>как к близким</em></h2>
+    <div class="rev-box rv d2" id="revBox">
+      <div class="q on"><div class="stars">★★★★★</div><p>«Шикарное место. Домики деревянные, мебель тоже, запах дерева и уюта, отличная территория, ухоженная, большая, детям есть где поиграть и посидеть компанией. Очень душевные хозяева, место прекрасное, тихое и спокойное»</p><b>mio mob</b><span>Отзыв с Яндекс Карт</span></div>
+      <div class="q"><div class="stars">★★★★★</div><p>«Лучше места в Кучугурах не найти (может, и вообще на Азовском море). Очень понравилось. На территории красота, домики замечательные. Налажена доставка из кафе обедов и ужинов прямо на веранду домика, заказ через мессенджер, цены адекватные, еда качественная. Для детей на территории есть чем заняться. Рекомендую!»</p><b>Марина</b><span>Отзыв с Яндекс Карт</span></div>
+      <div class="q"><div class="stars">★★★★★</div><p>«Домик наш был большой и удобный, всё есть для проживания: небольшой уголок кухни при входе в дом. Обеды и ужины можно заказать, и вам привезут с доставкой! Праздновали у дочери день рождения на территории комплекса, хозяева помогли с организацией торжества. Отдельное им спасибо! ❤❤❤»</p><b>Мария Двинских</b><span>Отзыв с Яндекс Карт</span></div>
+    </div>
+    <div class="dots" id="revDots"><i class="on"></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap faq-g">
+    <div>
+      <span class="label rv">Вопросы</span>
+      <h2 class="big rv d1">Частые <em>вопросы</em></h2>
+      <p class="txt rv d2" style="margin-top:24px">Не нашли ответ? Напишите нам в WhatsApp или Telegram — ответим в течение часа.</p>
+    </div>
+    <div class="rv d1">
+      <div class="f"><button>Есть ли интернет и кондиционер?</button><div><p>Во всех домиках есть бесплатный Wi-Fi и кондиционеры.</p></div></div>
+      <div class="f"><button>Как добраться от вокзала?</button><div><p>Мы организуем трансфер от ж/д вокзала или автовокзала (платно).</p></div></div>
+      <div class="f"><button>Можно ли с животными?</button><div><p>Да, мы рады гостям с домашними животными (собаки). Требуется предупреждение при бронировании.</p></div></div>
+      <div class="f"><button>Есть ли питание?</button><div><p>Основное размещение без питания, но в некоторых домиках есть кухня или кухонная зона. На территории есть общая оборудованная кухня. Рядом кафе и столовые (5–10 минут пешком). Возможна организация обеда и ужина с доставкой курьером в домик.</p></div></div>
+      <div class="f"><button>Время заезда и выезда?</button><div><p>Заезд с 14:00, выезд до 11:00.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ЗАЯВКА -->
+<section class="req" id="request">
+  <div class="wrap req-g">
+    <div>
+      <span class="label rv">Бронирование</span>
+      <h2 class="big rv d1">Забронируйте <em>свой отдых</em></h2>
+      <p class="txt rv d2" style="margin-top:24px">Заполните форму — мы свяжемся с вами в течение часа и подтвердим бронь.</p>
+      <ul class="cont-list rv d2">
+        <li><span>Телефон</span><a href="tel:+79183623277">+7 918 362 32 77</a></li>
+        <li><span>Email</span><a href="mailto:azovpatio@mail.ru">azovpatio@mail.ru</a></li>
+        <li><span>Заезд</span>с 14:00, выезд до 11:00</li>
+      </ul>
+      <div class="soc rv d3">
+        <a href="https://wa.me/79183623277" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://t.me/+79183623277" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://vk.com/azovpatio" target="_blank" rel="noopener">VK</a>
+        <a href="https://max.ru/u/f9LHodD0cOJ-ZAN-H31su82PsaGyM7rJNdObjqisZ41mGLzF_wbkhJtkGFo" target="_blank" rel="noopener">MAX</a>
+      </div>
+    </div>
+    <form class="form rv d1" id="bookForm">
+      <input type="checkbox" name="botcheck" id="f_bot" tabindex="-1" autocomplete="off" style="display:none">
+      <div class="fld"><label>Ваш номер телефона *</label><input type="tel" id="f_phone" placeholder="+7" required></div>
+      <div class="fr">
+        <div class="fld"><label>Дата заезда *</label><input type="date" id="f_in" required></div>
+        <div class="fld"><label>Дата выезда *</label><input type="date" id="f_out" required></div>
+      </div>
+      <div class="fr">
+        <div class="fld"><label>Количество гостей *</label><select id="f_g" required><option value="">Выберите</option><option>1 гость</option><option>2 гостя</option><option>3 гостя</option><option>4 гостя</option><option>5 гостей</option><option>6 гостей</option></select></div>
+        <div class="fld"><label>Какой домик *</label><select id="f_room" required></select></div>
+      </div>
+      <label class="chk"><input type="checkbox" id="f_pet"> У меня есть домашнее животное</label>
+      <div class="fld" id="petF"><label>Какое животное (порода, размер)</label><input type="text" id="f_petinfo"></div>
+      <button class="btn solid" type="submit">Отправить заявку</button>
+      <p class="note" id="bookNote">Заявка придёт администратору, мы свяжемся с вами по указанному номеру.</p>
+      <p class="note" id="bookStatus" role="status" style="font-size:.9rem;min-height:1.4em"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ФУТЕР / FIND US -->
+<footer id="contacts">
+  <div class="wrap">
+    <div class="fl"><b>АЗОВ ПАТИО</b><small>Уютный дворик на первой линии Азовского моря</small></div>
+    <div class="find">
+      <div>
+        <span class="label">Как нас найти</span>
+        <h2 class="big">Кучугуры,<br><em>Азовское море</em></h2>
+        <ul>
+          <li><span>Адрес</span><div>Краснодарский край, Темрюкский район, пос. Кучугуры, ул. Молодёжная 56</div></li>
+          <li><span>Телефон</span><a href="tel:+79183623277">+7 918 362 32 77</a></li>
+          <li><span>Email</span><a href="mailto:azovpatio@mail.ru">azovpatio@mail.ru</a></li>
+          <li><span>Соцсети</span><div><a href="https://vk.com/azovpatio" target="_blank" rel="noopener">VK</a> · <a href="https://wa.me/79183623277" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://t.me/+79183623277" target="_blank" rel="noopener">Telegram</a></div></li>
+        </ul>
+      </div>
+      <div class="mapb"><iframe loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2800.7409160129105!2d36.944402312045455!3d45.41456383662827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40eeee9f46c476bd%3A0xbce9b499551894e5!2z0JzQvtC70L7QtNGR0LbQvdCw0Y8g0YPQuy4sIDU2LCDQmtGD0YfRg9Cz0YPRgNGLLCDQmtGA0LDRgdC90L7QtNCw0YDRgdC60LjQuSDQutGA0LDQuSwg0KDQvtGB0YHQuNGPLCAzNTM1NDc!5e0!3m2!1sru!2snl!4v1774899004886!5m2!1sru!2snl"></iframe></div>
+    </div>
+    <div class="foot"><span>© 2026 Азов Патио. Все права защищены.</span><span>Кучугуры · Темрюкский район · Краснодарский край</span></div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/79183623277" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+<!-- Лайтбокс -->
+<div class="modal" id="lb">
+  <button class="mx" data-x>Закрыть</button>
+  <button class="mn mp" id="lbP">←</button>
+  <img id="lbI" alt="">
+  <button class="mn mnx" id="lbN">→</button>
+  <div class="mc" id="lbC"></div>
+</div>
+<!-- Видео -->
+<div class="modal" id="vm"><button class="mx" data-x>Закрыть</button><div id="vb"></div></div>
+
+<script>
+/* ==========================================================================
+   НАСТРОЙКИ — ЗДЕСЬ МЕНЯЮТСЯ ФОТО, ВИДЕО, ЦЕНЫ
+   ========================================================================== */
+const IMG = 'images/';
+const WA = '79183623277';
+
+/* 1) СЛАЙДЫ ГЛАВНОГО ЭКРАНА (широкие, красивые фото; меняйте на лучшие) */
+const HERO_SLIDES = [
+  IMG+'hfhr.png',
+  IMG+'photo-2026-03-30-19-39-29.jpg',
+  IMG+'IMG-20230627-204645-737.jpg',
+  IMG+'ghfdghf.png',
+  IMG+'20260422-153158.jpg'
+];
+
+/* ФОТО ВЕРАНДЫ (встроены в файл). Внутри домик такой же, как Стандарт — берём его фото интерьера */
+const VERANDA_OUT=['images/veranda-1.jpg','images/veranda-2.jpg','images/veranda-3.jpg'];
+/* 2) ДОМИКИ — фото, видео, цена */
+const ROOMS = [
+ { id:'standard', name:'Патио Стандарт', area:'Стандарт · 35 м²',
+   desc:'Погрузитесь в атмосферу спокойствия в домике из благородного дерева со своей верандой.',
+   price:'3 800 – 5 700 ₽',
+   specs:[['Гостей','До 4 (до 5 за доп. плату)'],['Спальные места','1 двуспальная + 2 односпальные'],['Планировка','1-комнатный домик с патио']],
+   video:'videos/standard.mp4',
+   photos:[IMG+'photo-2026-03-26-19-47-28.jpg',IMG+'photo-2026-03-30-19-39-08.jpg',IMG+'photo-2026-03-30-19-39-08-2.jpg'] },
+ { id:'veranda', isNew:true, name:'Патио с большой верандой', area:'Новинка · 1 комната + веранда',
+   desc:'Идеальный выбор для семейного отдыха с просторной кухонной зоной.',
+   price:'4 000 – 6 200 ₽',
+   specs:[['Гостей','До 4 (до 5 за доп. плату)'],['Планировка','1 комната + веранда'],['На веранде','Стол, холодильник, микроволновка']],
+   video:'videos/veranda.mp4',
+   photos:[...VERANDA_OUT,IMG+'photo-2026-03-30-19-39-08.jpg',IMG+'photo-2026-03-30-19-39-08-2.jpg'] }, /* веранда + интерьер как у Стандарта */
+ { id:'family', name:'Семейный Патио', area:'Семейный · 50 м²',
+   desc:'Идеальный выбор для семьй с детьми, здесь будет уютно и просторно.',
+   price:'4 700 – 7 000 ₽',
+   specs:[['Гостей','До 5'],['Спальные места','2 двуспальные + 1 односпальная'],['Планировка','2-комнатный домик с кухней']],
+   video:'videos/family.mp4',
+   photos:[IMG+'photo-2026-03-30-19-39-01.jpg',IMG+'photo-2026-03-26-20-06-40.jpg',IMG+'photo-2026-03-26-20-06-38.jpg',IMG+'photo-2026-03-26-20-06-46.jpg',IMG+'photo-2026-03-26-20-06-52.jpg',IMG+'photo-2026-03-26-20-06-44.jpg'] },
+ { id:'lux', name:'Патио-Люкс', area:'Люкс · 60 м² + дворик',
+   desc:'Просторный домик с собственным двориком — максимум комфорта и уединения.',
+   price:'5 500 – 7 500 ₽',
+   specs:[['Гостей','До 5 (до 6 за доп. плату)'],['Спальные места','1 двуспальная + 3 односпальные'],['Планировка','2-комнатный домик с кухней и своим двориком']],
+   video:'videos/lux.mp4',
+   photos:[IMG+'ghfdghf.png',IMG+'photo-2026-03-30-19-39-47.jpg',IMG+'photo-2026-03-30-19-39-43.jpg',IMG+'photo-2026-03-30-19-39-44.jpg',IMG+'photo-2026-03-30-19-39-45.jpg',IMG+'photo-2026-03-30-19-39-46.jpg',IMG+'photo-2026-03-30-19-39-41.jpg',IMG+'photo-2026-03-30-19-39-42.jpg',IMG+'photo-2026-03-30-19-39-38.jpg',IMG+'gerdgf.png'] }
+];
+
+/* 3) ТЕРРИТОРИЯ (первый слайдер) */
+const TERRITORY = [
+ [IMG+'photo-2026-03-30-19-39-14.jpg','Пляж','120 метров до моря','Тёплое мелководье и золотой песок в трёх минутах пешком.'],
+ [IMG+'kjjkm.png','Детям','Детская площадка','Батут, детский домик и качели — детям будет весело.'],
+ [IMG+'IMG-20230627-204645-737.jpg','Двор','Своё патио','Каждый домик выходит на собственный дворик в тени зелени.'],
+ [IMG+'photo-2026-03-30-19-39-13.jpg','Дом','Кухонная зона','Техника и посуда — готовьте как дома.'],
+ [IMG+'photo-2026-03-30-19-39-29.jpg','Безопасность','Закрытая территория','Парковка и спокойствие для всей семьи.'],
+ [IMG+'20260423-123801.jpg','Вечер','Мангальная зона','Со всем необходимым реквизитом для шашлыка.']
+];
+
+/* 4) РЯДОМ (второй слайдер) — рекомендую переименовать длинные файлы */
+const NEAR = [
+ ['images/near-termal.jpg','Термальные источники','Радоновые ванны'],
+ ['images/near-lotos.jpg','Долина лотосов','Цветущее озеро с лотосами'],
+ ['images/near-lavanda.jpg','Лавандовые поля','Обширные фиолетовые поля'],
+ ['images/near-delfinari.jpg','Дельфинарий «Немо»','Азовский дельфинарий'],
+ ['images/near-ataman.jpg','Атамань','Этнографический комплекс'],
+ ['images/near-karting.jpg','Картинг','Под открытым небом']
+];
+
+/* 5) ГАЛЕРЕЯ */
+/* НОВЫЕ ФОТО ТЕРРИТОРИИ (встроены в файл) */
+const NEWPH = ['images/territory-1.jpg','images/territory-2.jpg','images/territory-3.jpg','images/territory-4.jpg','images/territory-5.jpg','images/territory-6.jpg','images/territory-7.jpg'];
+const GALLERY = [...NEWPH, ...['photo-2026-03-30-19-39-29.jpg','photo-2026-03-30-19-39-03.jpg','photo-2026-03-30-19-39-14.jpg','photo-2026-03-30-19-39-13.jpg','kjjkm.png','hhh.png','hfhr.png','jgjh.png','hiih.png','ghrfhr.png','jhgj.png','gjgj.png','dghdg.png','dgdgd.png','gdgdg.png','photo-2026-03-30-19-39-05.jpg','20260422-153158.jpg','20250728-170309.jpg','DSC7349.jpg','20260422-163657.jpg','20260423-123801.jpg'].map(n=>IMG+n)];
+
+/* ========================================================================== */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const PH="data:image/svg+xml;utf8,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900"><rect width="100%" height="100%" fill="#2C2118"/><text x="50%" y="50%" fill="#C4A574" font-family="Georgia" font-size="44" text-anchor="middle" letter-spacing="8">ФОТО СКОРО</text></svg>');
+const fix=img=>{img.onerror=()=>{img.onerror=null;img.src=PH}};
+
+/* прелоадер */
+addEventListener('load',()=>setTimeout(()=>$('#pre').classList.add('hide'),1300));
+
+/* шапка */
+const hdr=$('#hdr'),fab=$('#fab');
+addEventListener('scroll',()=>{hdr.classList.toggle('solid',scrollY>80);fab.classList.toggle('show',scrollY>600);parallax()},{passive:true});
+
+/* меню */
+const nav=$('#nav');
+const setNav=o=>{nav.classList.toggle('open',o);document.body.classList.toggle('lock',o)};
+$('#openNav').onclick=()=>setNav(true);$('#closeNav').onclick=()=>setNav(false);
+$$('#nav a').forEach(a=>a.addEventListener('click',()=>setNav(false)));
+
+/* герой-слайды */
+const sl=$('#slides'),dots=$('#dots');let cur=0,timer;
+HERO_SLIDES.forEach((s,i)=>{sl.insertAdjacentHTML('beforeend',`<div class="slide ${i?'':'on'}"><div style="background-image:url('${s}')"></div></div>`);dots.insertAdjacentHTML('beforeend',`<i class="${i?'':'on'}"></i>`)});
+function go(n){const S=$$('.slide'),D=$$('#dots i');S[cur].classList.remove('on');D[cur].classList.remove('on');cur=(n+S.length)%S.length;S[cur].classList.add('on');void D[cur].offsetWidth;D[cur].classList.add('on');clearInterval(timer);timer=setInterval(()=>go(cur+1),6000)}
+$$('#dots i').forEach((d,i)=>d.onclick=()=>go(i));timer=setInterval(()=>go(cur+1),6000);
+
+/* домики */
+const list=$('#roomsList');
+ROOMS.forEach((r,i)=>{
+  list.insertAdjacentHTML('beforeend',`
+  <article class="row ${i%2?'flip':''}" id="room-${r.id}">
+    <div class="ph rv">
+      <div class="slider" data-i="${i}">
+        ${r.isNew?'<span class="tagnew">Новинка</span>':''}
+        <span class="cnt"><b>1</b> / ${r.photos.length}</span>
+        <div class="track">${r.photos.map(p=>`<img src="${p}" alt="${r.name}" loading="lazy">`).join('')}</div>
+      </div>
+      <div class="arr"><button data-s="${i}" data-d="-1">←</button><button data-s="${i}" data-d="1">→</button></div>
+      <button class="vid" data-v="${i}"><i>▶</i>Видео внутри</button>
+    </div>
+    <div class="info rv d1">
+      <span class="num">${String(i+1).padStart(2,'0')} / ${String(ROOMS.length).padStart(2,'0')}</span>
+      <h3>${r.name}</h3>
+      <span class="area">${r.area}</span>
+      <p class="desc">${r.desc}</p>
+      <ul class="specs">${r.specs.map(s=>`<li><span>${s[0]}</span><b>${s[1]}</b></li>`).join('')}</ul>
+      <div class="pr"><b>${r.price}</b><span>/ сутки</span></div>
+      <div class="btns"><a class="btn solid" href="#request" data-pick="${r.id}">Забронировать</a><button class="btn" data-ph="${i}">Все фото</button></div>
+    </div>
+  </article>`);
+});
+$$('#roomsList img').forEach(fix);
+const pos=ROOMS.map(()=>0);
+function slideTo(i,d){const n=ROOMS[i].photos.length;pos[i]=(pos[i]+d+n)%n;const s=$(`.slider[data-i="${i}"]`);$('.track',s).style.transform=`translateX(-${pos[i]*100}%)`;$('.cnt b',s).textContent=pos[i]+1}
+/* свайп */
+$$('.slider').forEach(s=>{let x=0;s.addEventListener('touchstart',e=>x=e.touches[0].clientX,{passive:true});s.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>40)slideTo(+s.dataset.i,dx<0?1:-1)})});
+
+/* селекты */
+const opts='<option value="">Выберите домик</option>'+ROOMS.map(r=>`<option value="${r.id}">${r.name}</option>`).join('');
+$('#q_room').innerHTML=opts;$('#f_room').innerHTML=opts;
+
+/* рельсы */
+function rail(id,data,dark){
+  const el=$('#'+id);
+  data.forEach(c=>el.insertAdjacentHTML('beforeend',`<div class="card"><div class="im"><img src="${c[0]}" alt="${c[2]}" loading="lazy" draggable="false"></div><small>${c[1]}</small><h4>${c[2]}</h4><p>${c[3]}</p></div>`));
+  $$('img',el).forEach(fix);
+  let down=false,sx=0,sl=0,moved=false;
+  el.addEventListener('mousedown',e=>{down=true;moved=false;sx=e.pageX;sl=el.scrollLeft;el.classList.add('drag')});
+  addEventListener('mouseup',()=>{down=false;el.classList.remove('drag')});
+  el.addEventListener('mousemove',e=>{if(!down)return;e.preventDefault();el.scrollLeft=sl-(e.pageX-sx)});
+}
+rail('r2',NEAR);
+$$('[data-rail]').forEach(b=>b.onclick=()=>{const r=$('#'+b.dataset.rail);r.scrollBy({left:+b.dataset.dir*Math.min(440,r.clientWidth*.8),behavior:'smooth'})});
+
+/* галерея */
+const grid=$('#grid');let shown=11;
+function drawG(){grid.innerHTML='';GALLERY.slice(0,shown).forEach((s,i)=>{const d=document.createElement('div');d.innerHTML=`<img src="${s}" alt="Азов Патио ${i+1}" loading="lazy">`;const im=d.firstChild;im.onerror=()=>d.remove();d.onclick=()=>openLB(GALLERY,i);grid.appendChild(d)});$('#moreG').style.display=shown>=GALLERY.length?'none':''}
+drawG();$('#moreG').onclick=()=>{shown=GALLERY.length;drawG()};
+
+/* лайтбокс */
+let L=[],li=0;const lb=$('#lb'),lbI=$('#lbI');
+const showLB=()=>{lbI.src=L[li];fix(lbI);$('#lbC').textContent=`${li+1} / ${L.length}`};
+function openLB(a,i){L=a;li=i;showLB();lb.classList.add('open');document.body.classList.add('lock')}
+$('#lbP').onclick=()=>{li=(li-1+L.length)%L.length;showLB()};$('#lbN').onclick=()=>{li=(li+1)%L.length;showLB()};
+function closeAll(){$$('.modal').forEach(m=>m.classList.remove('open'));$('#vb').innerHTML='';document.body.classList.remove('lock')}
+$$('[data-x]').forEach(b=>b.onclick=closeAll);
+$$('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeAll()}));
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeAll();setNav(false)}if(lb.classList.contains('open')){if(e.key==='ArrowLeft')$('#lbP').click();if(e.key==='ArrowRight')$('#lbN').click()}});
+
+/* видео */
+function openVideo(i){const r=ROOMS[i];$('#vb').innerHTML=`<video controls playsinline autoplay src="${r.video}"></video>`;
+  $('#vb video').onerror=()=>{$('#vb').innerHTML=`<div class="novid"><h3>Видео скоро появится</h3><p>Мы готовим видеообзор домика «${r.name}». Напишите нам — пришлём видео в мессенджер.</p><a class="btn white" href="https://wa.me/${WA}" target="_blank">Написать в WhatsApp</a></div>`};
+  $('#vm').classList.add('open');document.body.classList.add('lock')}
+
+/* общий клик */
+document.addEventListener('click',e=>{
+  let t;
+  if(t=e.target.closest('[data-s]'))slideTo(+t.dataset.s,+t.dataset.d);
+  else if(t=e.target.closest('[data-v]'))openVideo(+t.dataset.v);
+  else if(t=e.target.closest('[data-ph]'))openLB(ROOMS[+t.dataset.ph].photos,0);
+  else if(t=e.target.closest('.slider'))openLB(ROOMS[+t.dataset.i].photos,pos[+t.dataset.i]);
+  else if(t=e.target.closest('[data-pick]'))$('#f_room').value=t.dataset.pick;
+  if(t=e.target.closest('.f button'))t.parentElement.classList.toggle('on');
+});
+
+/* отзывы */
+let ri=0;const Q=$$('.q'),RD=$$('#revDots i');
+function rv(n){Q[ri].classList.remove('on');RD[ri].classList.remove('on');ri=(n+Q.length)%Q.length;Q[ri].classList.add('on');RD[ri].classList.add('on')}
+RD.forEach((d,i)=>d.onclick=()=>rv(i));setInterval(()=>rv(ri+1),9000);
+
+/* reveal + счётчики */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
+  const n=$('[data-n]',e.target)||(e.target.dataset&&e.target.dataset.n?e.target:null);
+  if(n){const to=+n.dataset.n,s=n.dataset.s||'',t0=performance.now();(function f(t){const p=Math.min((t-t0)/1800,1);n.textContent=Math.round(to*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)})(t0)}
+}),{threshold:.15});
+$$('.rv,.mask').forEach(el=>io.observe(el));
+
+/* параллакс */
+function parallax(){$$('[data-par]').forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;el.style.transform=`translateY(${(r.top+r.height/2-innerHeight/2)*-+el.dataset.par}px)`})}
+parallax();
+
+/* даты и формы */
+const today=new Date().toISOString().split('T')[0];
+['q_in','q_out','f_in','f_out'].forEach(id=>$('#'+id).min=today);
+$('#q_in').onchange=()=>$('#q_out').min=$('#q_in').value;
+$('#f_in').onchange=()=>$('#f_out').min=$('#f_in').value;
+$('#f_pet').onchange=e=>$('#petF').style.display=e.target.checked?'block':'none';
+const rn=id=>(ROOMS.find(r=>r.id===id)||{}).name||'не выбран';
+const sendWA=t=>open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,'_blank');
+
+/* ===== ОТПРАВКА ЗАЯВКИ НА ПОЧТУ (сервис Web3Forms) =====
+   Заявки приходят на почту, к которой привязан этот ключ. Ключ публичный, хранить его в коде нормально. */
+const FORM_KEY = 'bec8ac2b-0ff0-4d1e-8863-e81413e80b06';
+
+async function sendMail(fields){
+  const res = await fetch('https://api.web3forms.com/submit',{
+    method:'POST',
+    headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({
+      access_key:FORM_KEY,
+      subject:'Новая заявка с сайта «Азов Патио»',
+      from_name:'Сайт Азов Патио',
+      botcheck:$('#f_bot').checked,
+      ...fields
+    })
+  });
+  const j = await res.json();
+  if(!j.success) throw new Error(j.message||'send error');
+}
+
+/* Короткая форма в шапке: переносит даты и гостей в основную форму, где вводится телефон */
+$('#quick').onsubmit=e=>{e.preventDefault();
+  $('#f_in').value=$('#q_in').value;
+  $('#f_out').min=$('#f_in').value;
+  $('#f_out').value=$('#q_out').value;
+  $('#f_room').value=$('#q_room').value;
+  const n=Math.min(6,(+$('#q_ad').value)+(+$('#q_ch').value));
+  const g=$('#f_g');
+  for(const o of g.options){ if(o.text.startsWith(n+' ')) g.value=o.value||o.text; }
+  $('#request').scrollIntoView({behavior:'smooth'});
+  setTimeout(()=>$('#f_phone').focus({preventScroll:true}),700);
+};
+
+$('#bookForm').onsubmit=async e=>{e.preventDefault();
+  const btn=e.target.querySelector('button[type=submit]'), st=$('#bookStatus');
+  const data={
+    'Телефон':$('#f_phone').value,
+    'Заезд':$('#f_in').value,
+    'Выезд':$('#f_out').value,
+    'Гостей':$('#f_g').value,
+    'Домик':rn($('#f_room').value),
+    'С животным':$('#f_pet').checked?($('#f_petinfo').value||'да'):'нет'
+  };
+  const label=btn.textContent;
+  btn.disabled=true;btn.textContent='Отправляем…';st.style.color='';st.textContent='';
+  try{
+    await sendMail(data);
+    st.style.color='#3d7a4a';
+    st.textContent='Спасибо! Заявка отправлена — мы свяжемся с вами в ближайшее время.';
+    e.target.reset();$('#petF').style.display='none';
+  }catch(err){
+    st.style.color='#b3402f';
+    st.innerHTML='Не удалось отправить заявку. Напишите нам в <a href="https://wa.me/'+WA+'" target="_blank" rel="noopener" style="text-decoration:underline">WhatsApp</a> или позвоните.';
+  }finally{btn.disabled=false;btn.textContent=label}
+};
+</script>
+</body>
+</html>
